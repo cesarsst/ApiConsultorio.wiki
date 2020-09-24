@@ -27,7 +27,7 @@
 > **Campo | Tipo | Descrição**
 
 > * `title`| `String` | `Atributo inválido ou recurso não encontrado`
-> * `status` | `int` | `Status 400 - Bad Request`
+> * `status` | `Integer` | `Status 400 - Bad Request`
 > * `datails` | `String` | `Detalhe do atributo inválido`
 > * `usuario_id` | `Integer` | `Id do usuário de referência`
 ***
