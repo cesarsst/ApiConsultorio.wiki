@@ -8,7 +8,11 @@
 
 **Descrição**: Realiza consulta da existência do username e password fornecido.
 
-**Parametros**:
+**Parametros** - Opicional:
+> * `username ` | `String` | `Nome do usuário`
+> * `password` | `String` | `Senha do usuário`
+
+**Parametros Basic Auth** - Obrigatório:
 > * `username ` | `String` | `Nome do usuário`
 > * `password` | `String` | `Senha do usuário`
 
@@ -29,5 +33,14 @@
 > * `title`| `String` | `Atributo inválido ou recurso não encontrado`
 > * `status` | `Integer` | `Status 400 - Bad Request`
 > * `datails` | `String` | `Detalhe do atributo inválido`
+
+***
+
+**Erro**:  `Status 401`:
+
+> **Campo | Tipo | Descrição**
+
+> * `error`| `String` | `Unauthorized`
+> * `status` | `Integer` | `Status 401 - Unauthorized`
 
 ***
