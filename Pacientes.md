@@ -95,6 +95,7 @@ Necessário em todas as request:
 **Descrição**: Atualiza dados  de um cliente
 
 **Parametros** - Obrigatório:
+> * `id` | `Integer` | `Id do paciente a ser alterado`
 > * `nome` | `String` | `Nome do usuário`
 > * `cpf` | `String` | `CPF do usuário`
 > * `whatssapp` | `String` | `Numero de celular (whatsaap) com 15 dígitos`
@@ -111,6 +112,7 @@ Necessário em todas as request:
 
 > **Campo | Tipo | Descrição**
 
+> * `id` | `Integer` | `Id do paciente alterado`
 > * `nome` | `String` | `Nome do usuário`
 > * `cpf` | `String` | `CPF do usuário`
 > * `whatssapp` | `String` | `Numero de celular (whatsaap) com 15 dígitos`
