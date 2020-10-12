@@ -87,3 +87,48 @@ Necessário em todas as request:
 > * `status` | `Integer` | `404`
 
 ***
+
+### Rota: `v1/aux/updatePaciente`
+
+**Método**: `PUT`
+
+**Descrição**: Atualiza dados  de um cliente
+
+**Parametros** - Obrigatório:
+> * `nome` | `String` | `Nome do usuário`
+> * `cpf` | `String` | `CPF do usuário`
+> * `whatssapp` | `String` | `Numero de celular (whatsaap) com 15 dígitos`
+> * `email` | `String` | `Email para contato do paciente`
+> * `telefone` | `String` | `Telefone para contato do paciente`
+> * `cep` | `String` | `CEP do endereço do paciente`
+> * `numero` | `String` | `Numero da residência`
+> * `bairro` | `String` | `Nome do bairro`
+> * `cidade` | `String` | `Cidade do paciente`
+> * `estado` | `String` | `Estado do paciente`
+> * `complemento` | `String` | `Complemento do endereço do paciente`
+
+**Sucesso**:  `Status 200`:
+
+> **Campo | Tipo | Descrição**
+
+> * `nome` | `String` | `Nome do usuário`
+> * `cpf` | `String` | `CPF do usuário`
+> * `whatssapp` | `String` | `Numero de celular (whatsaap) com 15 dígitos`
+> * `email` | `String` | `Email para contato do paciente`
+> * `telefone` | `String` | `Telefone para contato do paciente`
+> * `cep` | `String` | `CEP do endereço do paciente`
+> * `numero` | `String` | `Numero da residência`
+> * `bairro` | `String` | `Nome do bairro`
+> * `cidade` | `String` | `Cidade do paciente`
+> * `estado` | `String` | `Estado do paciente`
+> * `complemento` | `String` | `Complemento do endereço do paciente`
+
+**Error**:  `Status 400`:
+
+> **Campo | Tipo | Descrição**
+
+> * `title` | `String` | `Atributo inválido!`
+> * `status` | `Integer` | `400 - Bad Request`
+> * `details` | `String` | `Mensagem do erro`
+
+***
