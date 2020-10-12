@@ -68,9 +68,6 @@ Necessário em todas as request:
 **Parametros** - Obrigatório:
 > * `nome` | `String` | `Nome do usuário`
 
-**Parametros Basic Auth** - Obrigatório:
-> * `username ` | `String` | `Username do operador do sistema logado`
-
 
 **Sucesso**:  `Status 200`:
 
