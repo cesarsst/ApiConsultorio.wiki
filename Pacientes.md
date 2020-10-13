@@ -131,3 +131,50 @@ Necessário em todas as request:
 > * `details` | `String` | `Mensagem do erro`
 
 ***
+
+
+### Rota: `v1/aux/findPacienteByName/{Nome do usuário}`
+
+**Método**: `GET`
+
+**Descrição**: Checa e lista usuários que contém no nome o parâmetro passado. É retornado o nome de todos usuários que satisfazem a condição juntamente com seu id.
+
+**Parametros** - Obrigatório:
+> * `nome` | `String` | `Nome do usuário`
+
+
+**Sucesso**:  `Status 200`:
+
+> **Campo | Tipo | Descrição**
+
+> * `id` | `Integer` | `Id do usuário`
+> * `nome` | `String` | `nome do usuário`
+
+**Error**:  `Status 404`:
+
+> **Campo | Tipo | Descrição**
+
+> * `error` | `String` | `Not found`
+> * `status` | `Integer` | `404`
+
+***
+
+### Rota: `v1/admin/deletePaciente/{id}`
+
+**Método**: `DELETE`
+
+**Descrição**: Deleta o paciente da base dados, junto com suas referências de endereço e contato. Deve ser fornecido no parâmetro {id} na rota, o ID do paciente desejado para exclusão. 
+
+**Parametros** - Obrigatório:
+
+
+**Sucesso**:  `Status 200`
+
+
+**Error**:  `Status 400`:
+
+> **Campo | Tipo | Descrição**
+
+> * `title` | `String` | `Recurso não encontrado!`
+> * `status` | `Integer` | `400 - Bad Request`
+> * `details` | `String` | `Mensagem do erro`
