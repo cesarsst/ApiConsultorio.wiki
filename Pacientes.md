@@ -66,7 +66,7 @@ Necessário em todas as request:
 **Descrição**: Checa e lista usuários que contém no nome o parâmetro passado. É retornado o nome de todos usuários que satisfazem a condição juntamente com seu id.
 
 **Parametros** - Obrigatório:
-> * `nome` | `String` | `Nome do usuário`
+> * `nome` | `String` | `Nome do paciente`
 
 
 **Sucesso**:  `Status 200`:
@@ -133,7 +133,7 @@ Necessário em todas as request:
 ***
 
 
-### Rota: `v1/aux/findPacienteByName/{Nome do usuário}`
+### Rota: `v1/aux/findPacienteByName/{Nome do paciente}`
 
 **Método**: `GET`
 
@@ -159,7 +159,7 @@ Necessário em todas as request:
 
 ***
 
-### Rota: `v1/admin/deletePaciente/{id}`
+### Rota: `v1/admin/deletePaciente/{ID do paciente}`
 
 **Método**: `DELETE`
 
