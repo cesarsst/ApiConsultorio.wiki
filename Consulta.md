@@ -130,3 +130,12 @@ Necessário em todas as request ter feito o login.
 
 **Descrição**: Deleta uma consulta com o id fornecido.
 
+**Sucesso**:  `Status 200`:
+
+**Error**:  `Status 404`:
+
+> **Campo | Tipo | Descrição**
+
+> * `title` | `String` | `Recurso não encontrado!`
+> * `status` | `Integer` | `404 - Bot found`
+> * `details` | `String` | `Mensagem do erro`
