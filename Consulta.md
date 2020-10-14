@@ -1,10 +1,6 @@
 # Consultas Requests
 
-Necessário em todas as request:
-
-**Parametros Basic Auth** - Obrigatório:
-> * `username ` | `String` | `Username do operador do sistema logado`
-
+Necessário em todas as request ter feito o login.
 
 **Erro**:  `Status 401`:
 
