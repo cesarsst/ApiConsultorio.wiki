@@ -1,0 +1,136 @@
+# Consultas Requests
+
+Necessário em todas as request:
+
+**Parametros Basic Auth** - Obrigatório:
+> * `username ` | `String` | `Username do operador do sistema logado`
+
+
+**Erro**:  `Status 401`:
+
+> **Campo | Tipo | Descrição**
+
+> * `error`| `String` | `Unauthorized`
+> * `status` | `Integer` | `Status 401 - Unauthorized`
+
+***
+### Rota: `v1/aux/newConsulta`
+
+**Método**: `POST`
+
+**Descrição**: Realiza cadastro de uma nova consulta
+
+**Parametros** - Obrigatório:
+> * `medicoId` | `Integer` | `Id do médico responsável pela consulta`
+> * `pacienteId` | `Integer` | `Id do paciente`
+> * `data` | `String` | `Data da consulta no formato YYYY-MM-DD HH:MM:SS`
+
+
+**Sucesso**:  `Status 200`:
+
+> **Campo | Tipo | Descrição**
+
+> * `id` | `Integer` | `Id da consulta`
+> * `concluida` | `Boolean` | `Status da consulta`
+> * `medicoId` | `Integer` | `Id do médico responsável`
+> * `pacienteId` | `Integer` | `Id do paciente`
+> * `data` | `Date time` | `Data da consulta no formato YYYY-MM-DD HH:MM:SS`
+
+**Error**:  `Status 400`:
+
+> **Campo | Tipo | Descrição**
+
+> * `title` | `String` | `Atributo inválido!`
+> * `status` | `Integer` | `400 - Bad Request`
+> * `details` | `String` | `Mensagem do erro`
+
+***
+
+### Rota: `v1/aux/findConsultaByUser`
+
+**Método**: `GET`
+
+**Descrição**: Procura todas as consultas em qual o profissional conectado é responsável. É retornado uma lista com todos os dados da consulta.
+
+
+**Sucesso**:  `Status 200`:
+
+> **Campo | Tipo | Descrição**
+
+> * `id` | `Integer` | `Id da consulta`
+> * `concluida` | `Boolean` | `Status da consulta`
+> * `medicoId` | `Integer` | `Id do médico responsável`
+> * `pacienteId` | `Integer` | `Id do paciente`
+> * `data` | `Date time` | `Data da consulta no formato YYYY-MM-DD HH:MM:SS`
+
+***
+
+### Rota: `v1/aux/findConsultaByPacienteId/{Id do paciente}`
+
+**Método**: `GET`
+
+**Descrição**: Busca por todas as consultas do paciente com id fornecido. 
+`
+
+**Sucesso**:  `Status 200`:
+
+> **Campo | Tipo | Descrição**
+
+> * `id` | `Integer` | `Id da consulta`
+> * `concluida` | `Boolean` | `Status da consulta`
+> * `medicoId` | `Integer` | `Id do médico responsável`
+> * `pacienteId` | `Integer` | `Id do paciente`
+> * `data` | `Date time` | `Data da consulta no formato YYYY-MM-DD HH:MM:SS`
+
+**Error**:  `Status 404`:
+
+> **Campo | Tipo | Descrição**
+
+> * `title` | `String` | `Recurso não encontrado!`
+> * `status` | `Integer` | `404 - Bot found`
+> * `details` | `String` | `Mensagem do erro`
+
+***
+
+
+### Rota: `v1/aux/updateConsulta`
+
+**Método**: `GET`
+
+**Descrição**: Atualiza dados de uma consulta.
+
+**Parametros** - Obrigatório:
+
+> * `id` | `Integer` | `Id da consulta`
+> * `concluida` | `Boolean` | `Status da consulta`
+> * `medicoId` | `Integer` | `Id do médico responsável`
+> * `pacienteId` | `Integer` | `Id do paciente`
+> * `data` | `String` | `Data da consulta no formato YYYY-MM-DD HH:MM:SS`
+
+
+**Sucesso**:  `Status 200`:
+
+
+> * `id` | `Integer` | `Id da consulta`
+> * `concluida` | `Boolean` | `Status da consulta`
+> * `medicoId` | `Integer` | `Id do médico responsável`
+> * `pacienteId` | `Integer` | `Id do paciente`
+> * `data` | `Date time` | `Data da consulta no formato YYYY-MM-DD HH:MM:SS`
+
+
+**Error**:  `Status 404`:
+
+> **Campo | Tipo | Descrição**
+
+> * `title` | `String` | `Recurso não encontrado!`
+> * `status` | `Integer` | `404 - Bot found`
+> * `details` | `String` | `Mensagem do erro`
+
+***
+
+### Rota: `v1/admin/deleteConsulta/{ID da consulta}`
+
+**Método**: `DELETE`
+
+**Descrição**: Deleta uma consulta com o id fornecido.
+
