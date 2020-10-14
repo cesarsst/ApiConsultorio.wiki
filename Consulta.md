@@ -69,7 +69,7 @@ Necessário em todas as request:
 
 **Método**: `GET`
 
-**Descrição**: Busca por todas as consultas do paciente com id fornecido. 
+**Descrição**: Busca por todas as consultas do paciente com id fornecido. É retornado uma lista com todos os dados da consulta.
 `
 
 **Sucesso**:  `Status 200`:
