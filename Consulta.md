@@ -14,7 +14,7 @@ Necessário em todas as request ter feito o login.
 
 **Método**: `POST`
 
-**Descrição**: Realiza cadastro de uma nova consulta
+**Descrição**: Realiza cadastro de uma nova consulta. Ao realizar uma nova consulta, automaticamente um pagamento com referência a esta consulta é criado.
 
 **Parametros** - Obrigatório:
 > * `medicoId` | `Integer` | `Id do médico responsável pela consulta`
