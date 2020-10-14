@@ -83,7 +83,7 @@ Necessário em todas as request ter feito o login.
 > **Campo | Tipo | Descrição**
 
 > * `title` | `String` | `Recurso não encontrado!`
-> * `status` | `Integer` | `404 - Bot found`
+> * `status` | `Integer` | `404 - Not found`
 > * `details` | `String` | `Mensagem do erro`
 
 ***
@@ -119,7 +119,7 @@ Necessário em todas as request ter feito o login.
 > **Campo | Tipo | Descrição**
 
 > * `title` | `String` | `Recurso não encontrado!`
-> * `status` | `Integer` | `404 - Bot found`
+> * `status` | `Integer` | `404 - Not found`
 > * `details` | `String` | `Mensagem do erro`
 
 ***
@@ -137,5 +137,5 @@ Necessário em todas as request ter feito o login.
 > **Campo | Tipo | Descrição**
 
 > * `title` | `String` | `Recurso não encontrado!`
-> * `status` | `Integer` | `404 - Bot found`
+> * `status` | `Integer` | `404 - Not found`
 > * `details` | `String` | `Mensagem do erro`
