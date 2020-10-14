@@ -1,4 +1,4 @@
-# PagamentosRequests
+# Pagamentos Requests
 
 Necessário em todas as request estar logado no sistema.
 
