@@ -10,6 +10,30 @@ Necessário em todas as request ter feito o login.
 > * `status` | `Integer` | `Status 401 - Unauthorized`
 
 ***
+### Rota `v1/admin/deleteConsultaById/{ID da Consulta}`
+
+**Método**: `DEL`
+
+**Descrição**: Apaga uma consulta com Id fornecido. Retorna o que.
+
+**Parametros** - Obrigatório/Opcional:
+> **Campo | Tipo | Descrição**
+
+> * `` | `` | ``
+> * `` | `` | ``
+> * `` | `` | ``
+
+**Sucesso**: `Status 200`
+> **Campo | Tipo | Descrição**
+
+> * `` | `` | ``
+
+**Error**: `Status 400`
+> **Campo | Tipo | Descrição**
+
+> * `` | `` | ``
+
+
 ### Rota: `v1/aux/newConsulta`
 
 **Método**: `POST`
