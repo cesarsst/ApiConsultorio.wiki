@@ -14,7 +14,7 @@ Necessário em todas as request ter feito o login.
 
 **Método**: `DEL`
 
-**Descrição**: Apaga uma consulta com Id fornecido. Retorna o que.
+**Descrição**: Apaga uma consulta com Id fornecido do banco de dados.
 
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
@@ -83,7 +83,6 @@ Necessário em todas as request ter feito o login.
 **Método**: `GET`
 
 **Descrição**: Busca por todas as consultas do paciente com id fornecido. É retornado uma lista com todos os dados da consulta.
-`
 
 **Sucesso**:  `Status 200`:
 
@@ -163,7 +162,7 @@ Necessário em todas as request ter feito o login.
 
 **Método**: `GET`
 
-**Descrição**: Busca por todas as consultas atribuídas ao profissional com id fornecido. Retorna o que.
+**Descrição**: Busca por todas as consultas atribuídas ao profissional com id fornecido.
 
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
