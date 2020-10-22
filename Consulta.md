@@ -16,13 +16,6 @@ Necessário em todas as request ter feito o login.
 
 **Descrição**: Apaga uma consulta com Id fornecido. Retorna o que.
 
-**Parametros** - Obrigatório/Opcional:
-> **Campo | Tipo | Descrição**
-
-> * `` | `` | ``
-> * `` | `` | ``
-> * `` | `` | ``
-
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
 
@@ -148,6 +141,7 @@ Necessário em todas as request ter feito o login.
 
 ***
 
+<!-- LEGACY??
 ### Rota: `v1/admin/deleteConsulta/{ID da consulta}`
 
 **Método**: `DELETE`
@@ -163,3 +157,20 @@ Necessário em todas as request ter feito o login.
 > * `title` | `String` | `Recurso não encontrado!`
 > * `status` | `Integer` | `404 - Not found`
 > * `details` | `String` | `Mensagem do erro`
+-->
+
+### Rota `v1/aux/findConsultaByProfissional/{{Id do Profissional}}`
+
+**Método**: `GET`
+
+**Descrição**: Busca por todas as consultas atribuídas ao profissional com id fornecido. Retorna o que.
+
+**Sucesso**: `Status 200`
+> **Campo | Tipo | Descrição**
+
+> * `` | `` | ``
+
+**Error**: `Status 400`
+> **Campo | Tipo | Descrição**
+
+> * `` | `` | ``
