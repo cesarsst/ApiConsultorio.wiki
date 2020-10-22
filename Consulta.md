@@ -10,6 +10,7 @@ Necessário em todas as request ter feito o login.
 > * `status` | `Integer` | `Status 401 - Unauthorized`
 
 ***
+
 ### Rota `v1/admin/deleteConsultaById/{ID da Consulta}`
 
 **Método**: `DEL`
@@ -17,14 +18,15 @@ Necessário em todas as request ter feito o login.
 **Descrição**: Apaga uma consulta com Id fornecido do banco de dados.
 
 **Sucesso**: `Status 200`
+
+**Error**: `Status 40`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
-
-**Error**: `Status 400`
-> **Campo | Tipo | Descrição**
-
-> * `` | `` | ``
+> * `title` | `String` | `Recurso não encontrado!s`
+> * `status` | `Integer` | `404`
+> * `details` | `` | `Consulta não encontrada com id {Id fornecido}`
+> * `timestamp` | `Integer` | `Dado do instante do erro`
+> * `developerMessage` | `String` | `Mensagem do erro`
 
 
 ### Rota: `v1/aux/newConsulta`
@@ -158,6 +160,7 @@ Necessário em todas as request ter feito o login.
 > * `details` | `String` | `Mensagem do erro`
 -->
 
+<!--     TODO: Completar essa parte
 ### Rota `v1/aux/findConsultaByProfissional/{{Id do Profissional}}`
 
 **Método**: `GET`
@@ -173,3 +176,4 @@ Necessário em todas as request ter feito o login.
 > **Campo | Tipo | Descrição**
 
 > * `` | `` | ``
+-->
