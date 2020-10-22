@@ -32,7 +32,7 @@ Necessário em todas as request ter feito o login.
 
 **Descrição**: Atualiza os dados cadastrados de um usuário. Retorna o que.
 
-**Parametros** - Obrigatório/Opcional:
+**Parametros** - Obrigatório:
 > **Campo | Tipo | Descrição**
 
 > * `nome` | `String` | `Nome do usuário`

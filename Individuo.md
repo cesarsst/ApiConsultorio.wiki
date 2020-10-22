@@ -100,7 +100,7 @@ Necessário em todas as request ter feito o login.
 
 **Descrição**: Cria um novo indivíduo no banco de dados. Retorna o nome do indivíduo e seu ID.
 
-**Parametros** - Obrigatório/Opcional:
+**Parametros** - Obrigatório:
 > **Campo | Tipo | Descrição**
 
 > * `nome` | `String` | `Nome do indivíduo`

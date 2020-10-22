@@ -160,20 +160,29 @@ Necessário em todas as request ter feito o login.
 > * `details` | `String` | `Mensagem do erro`
 -->
 
-<!--     TODO: Completar essa parte
 ### Rota `v1/aux/findConsultaByProfissional/{{Id do Profissional}}`
 
 **Método**: `GET`
 
-**Descrição**: Busca por todas as consultas atribuídas ao profissional com id fornecido.
+**Descrição**: Busca por todas as consultas atribuídas ao profissional com id fornecido e retorna uma lista.
 
-**Sucesso**: `Status 200`
+**Sucesso**: `Status 200`; retorna uma lista de objetos.
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
+> * `id` | `Integer` | `Id da consulta`
+> * `concluida` | `Boolean` | `Status de concluída ou não`
+> * `medicoId` | `Integer` | `Id do profissional responsável pela consulta`
+> * `data` | `String` | `Data da consultas no formato YYYY-MM-DD HH:MM:SS`
+> * `quitado` | `Boolean` | ``
+> * `resumo` | `String` | ``
+> * `valor` | `` | `Em reais, o valor da consulta.`
+> * `paciente` | `String` | `Nome do paciente`
 
-**Error**: `Status 400`
+**Error**: `Status 404`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
--->
+> * `title` | `String` | `Recurso não encontrado`
+> * `status` | `Integer` | `404`
+> * `details` | `String` | `Profissional não encontrado com id {Id fornecido}`
+> * `timestamp` | `Integer` | `Dado do instante do erro`
+> * `developerMessage` | `String` | `Mensagem do erro`
