@@ -16,18 +16,15 @@ Necessário em todas as request ter feito o login.
 
 **Método**: `GET`
 
-**Descrição**: Busca no banco de dados por todos os usuários cadastrados no sistema. Retorna uma lista com nome e id dos usuários.
+**Descrição**: Busca no banco de dados por todos os usuários cadastrados no sistema e retorna uma lista.
 
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
-
-**Error**: `Status 400`
-> **Campo | Tipo | Descrição**
-
-> * `` | `` | ``
-
+> * `id` | `Integer` | ``
+> * `nome` | `String` | ``
+> * `categ` | `String` | ``
+> * `password` | `null` | `dado não é enviado por questões de segurança`
 
 ### Rota `v1/admin/updateUser`
 
@@ -46,12 +43,18 @@ Necessário em todas as request ter feito o login.
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
+> * `nome` | `String` | `Novo nome do usuário`
+> * `categ` | `String` | `Nova categoria (permissões) do usuário`
+> * `username` | `String` | `Novo username do usuário`
+> * `password` | `String` | `Nova senha do usuário`
 
-**Error**: `Status 400`
+**Error**:  `Status 404`:
+
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
+> * `title` | `String` | `Recurso não encontrado!`
+> * `status` | `Integer` | `404 - Not Found`
+> * `details` | `String` | `Mensagem do erro`
 
 
 ### Rota `v1/admin/newUser`

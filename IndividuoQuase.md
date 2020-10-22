@@ -11,7 +11,7 @@ Necessário em todas as request ter feito o login.
 
 ***
 
-
+<!-- NOT WORKING
 ### Rota `v1/individuos/findByName/{{Nome do Indivíduo}}`
 
 **Método**: `GET`
@@ -27,6 +27,7 @@ Necessário em todas as request ter feito o login.
 > **Campo | Tipo | Descrição**
 
 > * `` | `` | ``
+-->
 
 <!--
 ### Rota `v1/individuos/` (update indivíduo)
@@ -51,11 +52,11 @@ Necessário em todas as request ter feito o login.
 
 > * `` | `` | ``
 -->
-### Rota `v1/admin/individuo/{{ID do Indivíduo}}`
+### Rota `v1/admin/individuo/{{ID do Indivíduo}}` (remoção de um indivíduo)
 
 **Método**: `DEL`
 
-**Descrição**: Faz o que. Retorna o que.
+**Descrição**: Faz o que.
 
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
@@ -65,9 +66,20 @@ Necessário em todas as request ter feito o login.
 **Error**: `Status 400`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
+> * `title` | `String` | `Atributo inválido!`
+> * `status` | `Integer` | `400 - Bad Request`
+> * `details` | `String` | `Mensagem do erro`
 
+**Error**: `Status 404`
+> **Campo | Tipo | Descrição**
 
+> * `title` | `String` | `Recurso não encontrado`
+> * `status` | `Integer` | `404`
+> * `details` | `String` | `Nenhum indivíduo encontrado com id {Id fornecido}`
+> * `timestamp` | `Integer` | `Dado do instante do erro`
+> * `developerMessage` | `String` | `Mensagem do erro`
+
+<!-- NAO UTILIZADO NO SISTEMA
 ### Rota `v1/aux/individuo` (get all individuos)
 
 **Método**: `GET`
@@ -105,3 +117,4 @@ Necessário em todas as request ter feito o login.
 > **Campo | Tipo | Descrição**
 
 > * `` | `` | ``
+-->
