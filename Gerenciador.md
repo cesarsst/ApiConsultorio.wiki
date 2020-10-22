@@ -63,7 +63,7 @@ Necessário em todas as request ter feito o login.
 
 **Descrição**: Cadastra um novo usuário no sistema. Retorna o que.
 
-**Parametros** - Obrigatório/Opcional:
+**Parametros** - Obrigatório:
 > **Campo | Tipo | Descrição**
 
 > * `nome` | `String` | `Nome do usuário`
@@ -74,7 +74,11 @@ Necessário em todas as request ter feito o login.
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
+> * `id` | `Integer` | `Id atribuído ao usuário pelo sistema`
+> * `nome` | `String` | `Nome do usuário`
+> * `categ` | `String` | `Categoria (permissões) do usuário`
+> * `username` | `String` | `Username do usuário`
+> * `password` | `String` | `Senha do usuário`
 
 **Error**: `Status 400`
 > **Campo | Tipo | Descrição**
@@ -83,7 +87,7 @@ Necessário em todas as request ter feito o login.
 
 ### Rota `v1/aux/getAllProfissional`
 
-**Método**: `GET``POST``DEL``PUT`
+**Método**: `GET`
 
 **Descrição**: Busca no banco de dados por todos os usuários com categoria "profissional". Retorna o que.
 
@@ -97,9 +101,7 @@ Necessário em todas as request ter feito o login.
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
-
-**Error**: `Status 400`
-> **Campo | Tipo | Descrição**
-
-> * `` | `` | ``
+> * `id` | `Integer` | ``
+> * `nome` | `String` | ``
+> * `categ` | `String` | ``
+> * `password` | `null` | `dado não é enviado por questões de segurança`
