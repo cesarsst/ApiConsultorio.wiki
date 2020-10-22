@@ -56,12 +56,9 @@ Necessário em todas as request ter feito o login.
 
 **Método**: `DEL`
 
-**Descrição**: Faz o que.
+**Descrição**: Remove um indivíduo do sistema.
 
 **Sucesso**: `Status 200`
-> **Campo | Tipo | Descrição**
-
-> * `` | `` | ``
 
 **Error**: `Status 400`
 > **Campo | Tipo | Descrição**

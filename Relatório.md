@@ -58,7 +58,7 @@ Necessário em todas as request ter feito o login.
 
 > * `profissionalName` | `String` | `Nome do profissional`
 > * `profissionalId` | `Integer` | `Id do profissional`
-> * `totalValor` | `Float` | ``
-> * `faltanteValor` | `Float` | ``
-> * `totalConsultas` | `Integer` | ``
-> * `consultasPaga` | `Integer` | ``
+> * `totalValor` | `Float` | `O total, em reais, referente a todas consultas marcadas e efetuadas pelo profissional`
+> * `faltanteValor` | `Float` | `Em reais, o valor ainda não pago pelos pacientes desse profissional`
+> * `totalConsultas` | `Integer` | `O número de consultas marcadas e efetuadas pelo profissional`
+> * `consultasPaga` | `Integer` | `O número de consultas pagas pelos pacientes deste profissional`

@@ -18,12 +18,12 @@ Necessário em todas as request ter feito o login.
 
 **Descrição**: Busca no banco de dados por todos os usuários cadastrados no sistema e retorna uma lista.
 
-**Sucesso**: `Status 200`
+**Sucesso**: `Status 200` (retorna uma lista de objetos)
 > **Campo | Tipo | Descrição**
 
-> * `id` | `Integer` | ``
-> * `nome` | `String` | ``
-> * `categ` | `String` | ``
+> * `id` | `Integer` | `id do usuário`
+> * `nome` | `String` | `Nome do usuário`
+> * `categ` | `String` | `Categoria (permissões) do usuário`
 > * `password` | `null` | `dado não é enviado por questões de segurança`
 
 ### Rota `v1/admin/updateUser`
@@ -83,7 +83,11 @@ Necessário em todas as request ter feito o login.
 **Error**: `Status 400`
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
+> * `title` | `String` | `Atributo inválido !`
+> * `status` | `Integer` | `400 - Bad Request`
+> * `details` | `String` | `Descrição do erro`
+> * `timestamp` | `Integer` | `Instante do erro`
+> * `developerMessage` | `String` | `Mensagem do erro`
 
 ### Rota `v1/aux/getAllProfissional`
 
@@ -91,17 +95,10 @@ Necessário em todas as request ter feito o login.
 
 **Descrição**: Busca no banco de dados por todos os usuários com categoria "profissional". Retorna o que.
 
-**Parametros** - Obrigatório/Opcional:
-> **Campo | Tipo | Descrição**
-
-> * `` | `` | ``
-> * `` | `` | ``
-> * `` | `` | ``
-
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
 
-> * `id` | `Integer` | ``
-> * `nome` | `String` | ``
-> * `categ` | `String` | ``
+> * `id` | `Integer` | `Id do profissional`
+> * `nome` | `String` | `Nome do profissional`
+> * `categ` | `String` | `Categoria (permissões) do profissional`
 > * `password` | `null` | `dado não é enviado por questões de segurança`
