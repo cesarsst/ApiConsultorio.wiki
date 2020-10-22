@@ -17,14 +17,17 @@ Necessário em todas as request ter feito o login.
 
 **Método**: `GET`
 
-**Descrição**: Busca as informações relevantes e produz um relatório do paciente. Retorna o Id do paciente, seu nome, valor total gasto, valor total ainda devendo, o total de consultas, e o total de consultas não pagas.
+**Descrição**: Busca as informações relevantes e retorna um relatório do paciente.
 
 **Parametros** - Obrigatório/Opcional:
 > **Campo | Tipo | Descrição**
 
-> * `` | `` | ``
-> * `` | `` | ``
-> * `` | `` | ``
+> * `idPaciente` | `Integer` | `O Id do paciente`
+> * `pacienteNome` | `String` | `O nome do paciente`
+> * `totalValor` | `Float` | `O total, em reais, referente a todas consultas marcadas e efetuadas pelo paciente`
+> * `faltanteValor` | `Float` | `Em reais, o valor ainda não pago pelo paciente`
+> * `totalConsultas` | `Integer` | `O número de consultas marcadas e efetuadas pelo paciente`
+> * `consultasNaoPaga` | `Integer` | `O número de consultas não pagas pelo paciente`
 
 **Sucesso**: `Status 200`
 > **Campo | Tipo | Descrição**
@@ -41,7 +44,7 @@ Necessário em todas as request ter feito o login.
 
 **Método**: `GET`
 
-**Descrição**: Busca as informações relevantes e produz um relatório do profissional. Retorna o que.
+**Descrição**: Busca as informações relevantes e retorna um relatório do profissional.
 
 **Parametros** - Obrigatório/Opcional:
 > **Campo | Tipo | Descrição**
